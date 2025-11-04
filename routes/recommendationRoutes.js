@@ -1,0 +1,9 @@
+const express = require('express');
+const router = express.Router();
+const { getRecommendations } = require('../controllers/recommendationController');
+const { protect } = require('../middleware/authMiddleware');
+
+router.use(protect);
+router.route('/').get(getRecommendations);
+
+module.exports = router;
