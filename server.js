@@ -15,9 +15,10 @@ const swaggerUi = require('swagger-ui-express');
 // Đọc file JSON đã được tạo tự động
 const swaggerDocument = require('./swagger-output.json'); 
 // ----------------------------
-const cors = require('cors');
+
 connectDB();
 const app = express();
+const cors = require('cors');
 app.use(express.json());
 app.use(cors());
 // --- Routes ---
