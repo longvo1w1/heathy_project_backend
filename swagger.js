@@ -7,10 +7,11 @@ const routes = [
   './routes/authRoutes.js',
   './routes/healthRecordRoutes.js',
   './routes/reminderRoutes.js',
-  './routes/workoutRoutes.js', // <-- THÊM DÒNG NÀY
-  './routes/recommendationRoutes.js', // <-- THÊM DÒNG NÀY
+  './routes/workoutRoutes.js', 
+  './routes/recommendationRoutes.js',
   './routes/chatRoutes.js',
-  './routes/ptAnalysisRoutes.js'
+  './routes/ptAnalysisRoutes.js',
+  './routes/foodRoutes.js'
 ];
 
 const doc = {

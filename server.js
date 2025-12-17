@@ -34,9 +34,10 @@ app.use('/api/auth', authRoutes);
 app.use('/api/health-records', healthRecordRoutes);
 app.use('/api/reminders', reminderRoutes);
 app.use('/api/workouts', workoutRoutes); // <-- THÊM DÒNG NÀY
-app.use('/api/recommendations', recommendationRoutes); // <-- THÊM DÒNG NÀY
+app.use('/api/recommendations', recommendationRoutes);
 app.use('/api/chat', chatRoutes);
 app.use('/api/analysis', ptAnalysisRoutes);
+app.use('/api/food', require('./routes/foodRoutes')); 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server đang chạy trên cổng http://localhost:5000/api-docs/`);
